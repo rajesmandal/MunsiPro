@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "327547311691",
+    "project_id": "munsi-pro",
+    "storage_bucket": "munsi-pro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:327547311691:android:00f1b6cfeedcbaba185fce",
+        "android_client_info": {
+          "package_name": "com.munsi.pro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmdvCfE1TsNLpgIz-GAOFA74XhnPnbYkA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
